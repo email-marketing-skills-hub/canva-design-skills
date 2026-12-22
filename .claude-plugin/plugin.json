@@ -1,0 +1,14 @@
+{
+  "name": "canva-design-skills",
+  "description": "Twelve independent Canva design workflows for briefs, brand kits, social assets, ads, presentations, templates, accessibility and export.",
+  "version": "1.0.0",
+  "homepage": "https://automations.app/",
+  "license": "MIT",
+  "keywords": [
+    "canva",
+    "design",
+    "agent-skills",
+    "brand-kit",
+    "accessibility"
+  ]
+}
